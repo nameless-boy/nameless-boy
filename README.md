@@ -1,1 +1,1 @@
-when you have no one
+I'll be ok
