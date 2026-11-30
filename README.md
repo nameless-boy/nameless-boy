@@ -1,2 +1,1 @@
-<img width="1052" height="588" alt="22505" src="https://github.com/user-attachments/assets/bf7ddf37-d2fc-41c0-801c-0f01230e1f55" />
-iwecare
+<img width="640" height="358" alt="22605" src="https://github.com/user-attachments/assets/c57a05b4-42cd-4b37-9fb3-98e29fd88d81" />
